@@ -1,0 +1,314 @@
+{
+  "en": {
+    "languageName": "English",
+    "appName": "XuxaAI",
+    "headline": "Build better AI prompts in your language.",
+    "subheadline": "Shape clearer requests, keep outputs in the right language, and discover workflows matched to your role.",
+    "languageSelector": "Language",
+    "roleSelector": "Role",
+    "roleDescription": "Choose the role that best matches your work so XuxaAI can tailor suggestions.",
+    "builderTitle": "Prompt Builder",
+    "builderDescription": "Fill in the essentials below and XuxaAI will assemble a structured prompt for you.",
+    "generatedPromptTitle": "Structured Prompt",
+    "generatedPromptDescription": "The generated prompt stays aligned with your selected language.",
+    "copy": "Copy prompt",
+    "copied": "Copied",
+    "samplePromptTitle": "Sample Prompt",
+    "samplePromptDescription": "A localized starter idea you can adapt.",
+    "workflowTitle": "Workflow Suggestions",
+    "workflowDescription": "Three role-based AI workflows in your selected language.",
+    "formLabels": {
+      "instructions": "Instructions",
+      "context": "Context",
+      "example": "Example",
+      "limitations": "Limitations"
+    },
+    "formPlaceholders": {
+      "instructions": "Describe what the AI should do, how it should think, and what kind of response you want.",
+      "context": "Add background, audience, goals, or useful business context.",
+      "example": "Add a sample output, a pattern to follow, or a small before-and-after example.",
+      "limitations": "List constraints, exclusions, compliance limits, or things the AI must avoid."
+    },
+    "roles": {
+      "student": "Student",
+      "legal": "Legal",
+      "communications": "Communications",
+      "sales": "Sales",
+      "founder": "Founder",
+      "other": "Other"
+    },
+    "sections": {
+      "role": "ROLE",
+      "instructions": "INSTRUCTIONS",
+      "context": "CONTEXT",
+      "example": "EXAMPLE",
+      "limitations": "LIMITATIONS",
+      "reassess": "RE-ASSESS YOURSELF"
+    },
+    "reassessInstruction": "Before finalizing your answer, verify that the response is accurate, useful, well-structured, and fully written in English. Improve it once if needed.",
+    "outputInstruction": "All output must be written in English.",
+    "defaults": {
+      "empty": "Not provided yet."
+    }
+  },
+  "es": {
+    "languageName": "Español",
+    "appName": "XuxaAI",
+    "headline": "Crea mejores prompts de IA en tu idioma.",
+    "subheadline": "Redacta solicitudes más claras, mantén las respuestas en el idioma correcto y descubre flujos de trabajo según tu rol.",
+    "languageSelector": "Idioma",
+    "roleSelector": "Rol",
+    "roleDescription": "Elige el rol que mejor representa tu trabajo para que XuxaAI adapte sus sugerencias.",
+    "builderTitle": "Constructor de Prompts",
+    "builderDescription": "Completa lo esencial y XuxaAI armará un prompt estructurado por ti.",
+    "generatedPromptTitle": "Prompt Estructurado",
+    "generatedPromptDescription": "El prompt generado se mantiene alineado con el idioma seleccionado.",
+    "copy": "Copiar prompt",
+    "copied": "Copiado",
+    "samplePromptTitle": "Prompt de Ejemplo",
+    "samplePromptDescription": "Una idea inicial localizada que puedes adaptar.",
+    "workflowTitle": "Sugerencias de Flujo de Trabajo",
+    "workflowDescription": "Tres flujos de trabajo con IA según tu rol y tu idioma seleccionado.",
+    "formLabels": {
+      "instructions": "Instrucciones",
+      "context": "Contexto",
+      "example": "Ejemplo",
+      "limitations": "Limitaciones"
+    },
+    "formPlaceholders": {
+      "instructions": "Describe qué debe hacer la IA, cómo debe razonar y qué tipo de respuesta esperas.",
+      "context": "Agrega antecedentes, audiencia, objetivos o contexto útil del negocio.",
+      "example": "Agrega una salida de ejemplo, un patrón a seguir o un pequeño antes y después.",
+      "limitations": "Enumera restricciones, exclusiones, límites de cumplimiento o cosas que la IA debe evitar."
+    },
+    "roles": {
+      "student": "Estudiante",
+      "legal": "Legal",
+      "communications": "Comunicación",
+      "sales": "Ventas",
+      "founder": "Fundador",
+      "other": "Otro"
+    },
+    "sections": {
+      "role": "ROL",
+      "instructions": "INSTRUCCIONES",
+      "context": "CONTEXTO",
+      "example": "EJEMPLO",
+      "limitations": "LIMITACIONES",
+      "reassess": "VUELVE A EVALUARTE"
+    },
+    "reassessInstruction": "Antes de finalizar tu respuesta, verifica que sea precisa, útil, esté bien estructurada y completamente escrita en español. Mejórala una vez si hace falta.",
+    "outputInstruction": "Toda la salida debe escribirse en español.",
+    "defaults": {
+      "empty": "Aún no proporcionado."
+    }
+  },
+  "pt-BR": {
+    "languageName": "Português (Brasil)",
+    "appName": "XuxaAI",
+    "headline": "Crie prompts de IA melhores no seu idioma.",
+    "subheadline": "Escreva pedidos mais claros, mantenha as respostas no idioma certo e descubra fluxos de trabalho de acordo com sua função.",
+    "languageSelector": "Idioma",
+    "roleSelector": "Função",
+    "roleDescription": "Escolha a função que melhor representa seu trabalho para a XuxaAI adaptar as sugestões.",
+    "builderTitle": "Construtor de Prompts",
+    "builderDescription": "Preencha o essencial e a XuxaAI montará um prompt estruturado para você.",
+    "generatedPromptTitle": "Prompt Estruturado",
+    "generatedPromptDescription": "O prompt gerado permanece alinhado ao idioma selecionado.",
+    "copy": "Copiar prompt",
+    "copied": "Copiado",
+    "samplePromptTitle": "Prompt de Exemplo",
+    "samplePromptDescription": "Uma ideia inicial localizada para você adaptar.",
+    "workflowTitle": "Sugestões de Fluxo de Trabalho",
+    "workflowDescription": "Três fluxos de trabalho com IA de acordo com sua função e seu idioma.",
+    "formLabels": {
+      "instructions": "Instruções",
+      "context": "Contexto",
+      "example": "Exemplo",
+      "limitations": "Limitações"
+    },
+    "formPlaceholders": {
+      "instructions": "Descreva o que a IA deve fazer, como deve raciocinar e qual tipo de resposta você espera.",
+      "context": "Adicione contexto, público, objetivos ou informações úteis do negócio.",
+      "example": "Adicione uma saída de exemplo, um padrão a seguir ou um pequeno antes e depois.",
+      "limitations": "Liste restrições, exclusões, limites de compliance ou coisas que a IA deve evitar."
+    },
+    "roles": {
+      "student": "Estudante",
+      "legal": "Jurídico",
+      "communications": "Comunicação",
+      "sales": "Vendas",
+      "founder": "Fundador",
+      "other": "Outro"
+    },
+    "sections": {
+      "role": "PAPEL",
+      "instructions": "INSTRUÇÕES",
+      "context": "CONTEXTO",
+      "example": "EXEMPLO",
+      "limitations": "LIMITAÇÕES",
+      "reassess": "REAVALIE A SI MESMO"
+    },
+    "reassessInstruction": "Antes de finalizar sua resposta, verifique se ela está correta, útil, bem estruturada e totalmente escrita em português do Brasil. Melhore uma vez se necessário.",
+    "outputInstruction": "Toda a saída deve ser escrita em português do Brasil.",
+    "defaults": {
+      "empty": "Ainda não informado."
+    }
+  },
+  "de": {
+    "languageName": "Deutsch",
+    "appName": "XuxaAI",
+    "headline": "Erstelle bessere KI-Prompts in deiner Sprache.",
+    "subheadline": "Formuliere klarere Anfragen, halte Ausgaben in der richtigen Sprache und entdecke Workflows passend zu deiner Rolle.",
+    "languageSelector": "Sprache",
+    "roleSelector": "Rolle",
+    "roleDescription": "Wähle die Rolle, die deine Arbeit am besten beschreibt, damit XuxaAI passende Vorschläge machen kann.",
+    "builderTitle": "Prompt-Builder",
+    "builderDescription": "Fülle das Wesentliche aus und XuxaAI erstellt daraus einen strukturierten Prompt.",
+    "generatedPromptTitle": "Strukturierter Prompt",
+    "generatedPromptDescription": "Der erzeugte Prompt bleibt an deine ausgewählte Sprache angepasst.",
+    "copy": "Prompt kopieren",
+    "copied": "Kopiert",
+    "samplePromptTitle": "Beispiel-Prompt",
+    "samplePromptDescription": "Eine lokalisierte Ausgangsidee, die du anpassen kannst.",
+    "workflowTitle": "Workflow-Vorschläge",
+    "workflowDescription": "Drei KI-Workflows passend zu deiner Rolle und Sprache.",
+    "formLabels": {
+      "instructions": "Anweisungen",
+      "context": "Kontext",
+      "example": "Beispiel",
+      "limitations": "Einschränkungen"
+    },
+    "formPlaceholders": {
+      "instructions": "Beschreibe, was die KI tun soll, wie sie denken soll und welche Art von Antwort du erwartest.",
+      "context": "Füge Hintergrund, Zielgruppe, Ziele oder hilfreichen Geschäftskontext hinzu.",
+      "example": "Füge eine Beispielausgabe, ein gewünschtes Muster oder ein kleines Vorher-Nachher-Beispiel hinzu.",
+      "limitations": "Liste Grenzen, Ausschlüsse, Compliance-Vorgaben oder Dinge auf, die die KI vermeiden muss."
+    },
+    "roles": {
+      "student": "Student",
+      "legal": "Recht",
+      "communications": "Kommunikation",
+      "sales": "Vertrieb",
+      "founder": "Gründer",
+      "other": "Andere"
+    },
+    "sections": {
+      "role": "ROLLE",
+      "instructions": "ANWEISUNGEN",
+      "context": "KONTEXT",
+      "example": "BEISPIEL",
+      "limitations": "EINSCHRÄNKUNGEN",
+      "reassess": "BEWERTE DICH ERNEUT"
+    },
+    "reassessInstruction": "Bevor du deine Antwort abschließt, prüfe, ob sie korrekt, nützlich, gut strukturiert und vollständig auf Deutsch geschrieben ist. Verbessere sie bei Bedarf einmal.",
+    "outputInstruction": "Die gesamte Ausgabe muss auf Deutsch geschrieben sein.",
+    "defaults": {
+      "empty": "Noch nicht angegeben."
+    }
+  },
+  "fr": {
+    "languageName": "Français",
+    "appName": "XuxaAI",
+    "headline": "Créez de meilleurs prompts IA dans votre langue.",
+    "subheadline": "Formulez des demandes plus claires, gardez les réponses dans la bonne langue et découvrez des workflows adaptés à votre rôle.",
+    "languageSelector": "Langue",
+    "roleSelector": "Rôle",
+    "roleDescription": "Choisissez le rôle qui correspond le mieux à votre travail pour que XuxaAI adapte ses suggestions.",
+    "builderTitle": "Générateur de Prompts",
+    "builderDescription": "Renseignez l’essentiel et XuxaAI composera un prompt structuré pour vous.",
+    "generatedPromptTitle": "Prompt Structuré",
+    "generatedPromptDescription": "Le prompt généré reste aligné avec la langue sélectionnée.",
+    "copy": "Copier le prompt",
+    "copied": "Copié",
+    "samplePromptTitle": "Prompt d’Exemple",
+    "samplePromptDescription": "Une idée de départ localisée que vous pouvez adapter.",
+    "workflowTitle": "Suggestions de Workflow",
+    "workflowDescription": "Trois workflows IA selon votre rôle et la langue choisie.",
+    "formLabels": {
+      "instructions": "Instructions",
+      "context": "Contexte",
+      "example": "Exemple",
+      "limitations": "Limites"
+    },
+    "formPlaceholders": {
+      "instructions": "Décrivez ce que l’IA doit faire, comment elle doit raisonner et quel type de réponse vous attendez.",
+      "context": "Ajoutez du contexte, l’audience, les objectifs ou des informations métier utiles.",
+      "example": "Ajoutez un exemple de sortie, un modèle à suivre ou un petit avant-après.",
+      "limitations": "Listez les contraintes, exclusions, limites de conformité ou éléments que l’IA doit éviter."
+    },
+    "roles": {
+      "student": "Étudiant",
+      "legal": "Juridique",
+      "communications": "Communication",
+      "sales": "Ventes",
+      "founder": "Fondateur",
+      "other": "Autre"
+    },
+    "sections": {
+      "role": "RÔLE",
+      "instructions": "INSTRUCTIONS",
+      "context": "CONTEXTE",
+      "example": "EXEMPLE",
+      "limitations": "LIMITES",
+      "reassess": "RÉÉVALUE-TOI"
+    },
+    "reassessInstruction": "Avant de finaliser votre réponse, vérifiez qu’elle est correcte, utile, bien structurée et entièrement rédigée en français. Améliorez-la une fois si nécessaire.",
+    "outputInstruction": "Toute la sortie doit être rédigée en français.",
+    "defaults": {
+      "empty": "Pas encore renseigné."
+    }
+  },
+  "it": {
+    "languageName": "Italiano",
+    "appName": "XuxaAI",
+    "headline": "Crea prompt AI migliori nella tua lingua.",
+    "subheadline": "Scrivi richieste più chiare, mantieni le risposte nella lingua corretta e scopri workflow adatti al tuo ruolo.",
+    "languageSelector": "Lingua",
+    "roleSelector": "Ruolo",
+    "roleDescription": "Scegli il ruolo che rappresenta meglio il tuo lavoro così XuxaAI può adattare i suggerimenti.",
+    "builderTitle": "Generatore di Prompt",
+    "builderDescription": "Compila gli elementi essenziali e XuxaAI comporrà un prompt strutturato per te.",
+    "generatedPromptTitle": "Prompt Strutturato",
+    "generatedPromptDescription": "Il prompt generato rimane allineato alla lingua selezionata.",
+    "copy": "Copia prompt",
+    "copied": "Copiato",
+    "samplePromptTitle": "Prompt di Esempio",
+    "samplePromptDescription": "Un’idea iniziale localizzata che puoi adattare.",
+    "workflowTitle": "Suggerimenti di Workflow",
+    "workflowDescription": "Tre workflow IA in base al tuo ruolo e alla lingua selezionata.",
+    "formLabels": {
+      "instructions": "Istruzioni",
+      "context": "Contesto",
+      "example": "Esempio",
+      "limitations": "Limiti"
+    },
+    "formPlaceholders": {
+      "instructions": "Descrivi cosa deve fare l’IA, come deve ragionare e quale tipo di risposta ti aspetti.",
+      "context": "Aggiungi contesto, pubblico, obiettivi o informazioni di business utili.",
+      "example": "Aggiungi un output di esempio, un modello da seguire o un piccolo prima-e-dopo.",
+      "limitations": "Elenca vincoli, esclusioni, limiti di compliance o cose che l’IA deve evitare."
+    },
+    "roles": {
+      "student": "Studente",
+      "legal": "Legale",
+      "communications": "Comunicazione",
+      "sales": "Vendite",
+      "founder": "Fondatore",
+      "other": "Altro"
+    },
+    "sections": {
+      "role": "RUOLO",
+      "instructions": "ISTRUZIONI",
+      "context": "CONTESTO",
+      "example": "ESEMPIO",
+      "limitations": "LIMITI",
+      "reassess": "RIVALUTA TE STESSO"
+    },
+    "reassessInstruction": "Prima di finalizzare la tua risposta, verifica che sia corretta, utile, ben strutturata e interamente scritta in italiano. Migliorala una volta se necessario.",
+    "outputInstruction": "Tutto l’output deve essere scritto in italiano.",
+    "defaults": {
+      "empty": "Non ancora fornito."
+    }
+  }
+}
