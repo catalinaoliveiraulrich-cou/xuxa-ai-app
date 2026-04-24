@@ -23,7 +23,7 @@ export function TextAreaInput({
       value={value}
       placeholder={placeholder}
       onChange={(event) => onChange(event.target.value)}
-      className="min-h-[120px] rounded-3xl border border-slate-200 bg-white px-4 py-3 text-sm leading-6 text-slate-900 outline-none transition focus:border-cyan-500 focus:ring-4 focus:ring-cyan-100"
+      className="min-h-[136px] rounded-[24px] border border-slate-200/85 bg-white/92 px-4 py-3.5 text-[15px] leading-6 text-slate-900 shadow-[inset_0_1px_0_rgba(255,255,255,0.8)] outline-none transition duration-200 placeholder:text-slate-400 focus:border-cyan-500 focus:ring-4 focus:ring-cyan-100"
     />
   );
 }
